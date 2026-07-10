@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+data/chroma/
+data/ticket_log.jsonl
+data/traces.jsonl
+.git/
+tests/
